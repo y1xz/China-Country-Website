@@ -1,17 +1,19 @@
 body{
-    background-color:ghostwhite
+    background-color:#EFE8D8;
 }
 
 .banner{
     text-align:center;
+    background-color:red;
 }
 
 h1{
     font-size:50px;
+    color:yellow;
 }
 
 nav a{
-  color:blue;
+  color:yellow;
   margin:0 10px 0 10x;
   display:inline-block;
   width:24%;
@@ -26,17 +28,27 @@ nav{
 
 nav a:hover{
     border-bottom:2px solid blue;
-    color:red !important;
+    color:white !important;
 }
 
 hr{
-    height:10px;
+    height:5px;
     background-color:black;
     border:none;
 }
 
-#flag{
+#paragraph{
+    font-size:30px;
+}
 
+.flag,.geography,.GWOC{
+    flex:1;
+    padding:5px;
+}
+
+.container{
+    display:flex;
+    text-align:center;
 }
 
 footer{
