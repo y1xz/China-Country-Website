@@ -5,6 +5,9 @@ body{
 .banner{
     text-align:center;
     background-color:red;
+    padding-top:20px;
+    margin:0;
+    padding:0
 }
 
 h1{
@@ -34,14 +37,14 @@ nav a:hover{
 hr{
     height:5px;
     background-color:black;
-    border:none;
+    margin:0;
 }
 
 #paragraph{
     font-size:30px;
 }
 
-.flag,.geography,.GWOC{
+.flag,.geography,.GWOC,.army,.buildings,.president{
     flex:1;
     padding:5px;
 }
