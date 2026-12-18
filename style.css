@@ -64,3 +64,8 @@ footer{
 footer p{
     margin:0;
 }
+
+.video{
+    display:flex;
+    flex:1;
+}
